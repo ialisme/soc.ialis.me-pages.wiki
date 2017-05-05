@@ -8,6 +8,8 @@ Some things to know:
 
 * `/about, /about/more` (`about.md`, `about/more.md`) will still be managed by Mastodon and will require a manual copy from this repo,
 * Since we have a lot to say, `/about/more` needs to present all the basics and we'll use dedicated pages for the rest (The "full guidelines" for example will be on `/terms`, along with the privacy policy. This page will be fully managed by this repo.)
+* Please use only ONE category per blog post
+* Blog categories pages needs to be created manually (see `./blog/`)
 * For now the layout has some fonts kirks and is not exactly the same as the Mastodon's managed part. I'll look to that around the 11-12 May).
 * I hope that we get this live for the 14th May
 
