@@ -1,6 +1,6 @@
 Welcome to the ialisme.github.io wiki!
 
-This repo is the source of the [Jekyll](http://jekyllrb.com] site that will run over the Mastodon instance at [soc.ialis.me](https://soc.ialis.me). It will be managed by soc.ialis.me' PR team and more broadly the collective.
+This repo is the source of the [Jekyll](http://jekyllrb.com) site that will run over the Mastodon instance at [soc.ialis.me](https://soc.ialis.me). It will be managed by soc.ialis.me' PR team and more broadly the collective.
 
 For the time being, the `master` branch is where all the work should happen. It will be automatically deployed at [https://ialisme.github.io](https://ialisme.github.io) to preview the changes. Once ready I (@hrefhref) will put it live on soc.ialis.me.
 
